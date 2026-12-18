@@ -1,8 +1,8 @@
 // =====================================================
 // CONFIGURATION - Gets from config.js
 // =====================================================
-const DEFAULT_WISP = window.SITE_CONFIG?.defaultWisp ?? "wss://glseries.net/wisp/";
-const WISP_SERVERS = [{ name: "GLSeries", url: "wss://glseries.net/wisp/" }];
+const DEFAULT_WISP = window.SITE_CONFIG?.defaultWisp ?? "wss://fast.prod.page/";
+const WISP_SERVERS = [{ name: "I like trains btw", url: "wss://fast.prod.page/" }];
 
 // Initialize default proxy server if not set
 if (!localStorage.getItem("proxServer")) {
